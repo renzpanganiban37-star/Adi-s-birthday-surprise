@@ -1,0 +1,578 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Adi ♡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  min-height:100vh;
+  color:#fff;
+  font-family:'Poppins',sans-serif;
+  text-align:center;
+  overflow-x:hidden;
+  background:
+    radial-gradient(ellipse at 50% 15%,#702d85 0%,transparent 55%),
+    linear-gradient(145deg,#10001e,#380047,#160020);
+}
+
+body:before {
+  content:"";
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  background-image:
+    radial-gradient(white 1px,transparent 1px),
+    radial-gradient(#ff9de2 1px,transparent 1px);
+  background-size:65px 65px,110px 110px;
+  animation:stars 12s linear infinite;
+}
+
+@keyframes stars {
+  to { background-position:65px 130px,-110px 110px; }
+}
+
+.container {
+  width:min(92%,650px);
+  margin:auto;
+  padding:65px 0 45px;
+  position:relative;
+  z-index:1;
+}
+
+.small-title {
+  font-size:11px;
+  letter-spacing:6px;
+  color:#ffb5e5;
+  margin-bottom:25px;
+}
+
+h1 {
+  font-family:'Playfair Display',serif;
+  font-style:italic;
+  font-size:clamp(39px,8vw,67px);
+  line-height:1.2;
+  color:#fff0fa;
+  text-shadow:0 0 25px #ff65d5;
+}
+
+.subtitle {
+  font-family:'Playfair Display',serif;
+  font-style:italic;
+  font-size:28px;
+  margin-top:5px;
+}
+
+.description {
+  color:#ffc5e9;
+  font-size:13px;
+  margin:22px 0 35px;
+}
+
+.countdown {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:9px;
+  margin-bottom:30px;
+}
+
+.time-box {
+  padding:15px 3px;
+  border:1px solid #d76bc1;
+  border-radius:15px;
+  background:rgba(255,255,255,.06);
+  box-shadow:0 0 20px rgba(255,80,220,.12);
+}
+
+.time-box span {
+  display:block;
+  font-family:'Playfair Display',serif;
+  font-size:clamp(27px,7vw,42px);
+}
+
+.time-box small {
+  font-size:9px;
+  letter-spacing:2px;
+  color:#ffb5e5;
+}
+
+.date {
+  display:inline-block;
+  padding:12px 25px;
+  border:1px solid #df79cb;
+  border-radius:40px;
+  letter-spacing:3px;
+  color:#ffd0ed;
+  font-size:12px;
+  margin-bottom:30px;
+}
+
+.message {
+  font-family:'Playfair Display',serif;
+  font-style:italic;
+  font-size:17px;
+  line-height:1.8;
+  color:#ffe8f8;
+  margin-bottom:28px;
+}
+
+.player {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:13px;
+  padding:12px;
+  border:1px solid #c56ab7;
+  border-radius:40px;
+  background:rgba(255,255,255,.08);
+  max-width:430px;
+  margin:auto;
+}
+
+.player button {
+  width:40px;
+  height:40px;
+  border:0;
+  border-radius:50%;
+  background:#ff80d6;
+  color:#310044;
+  font-size:17px;
+  cursor:pointer;
+}
+
+.track {
+  font-size:12px;
+  text-align:left;
+}
+
+.track small {
+  display:block;
+  color:#ffc5e9;
+  font-size:10px;
+}
+
+.main-button {
+  display:inline-block;
+  padding:13px 27px;
+  border:1px solid #ff9cde;
+  border-radius:35px;
+  background:rgba(255,100,200,.13);
+  color:white;
+  cursor:pointer;
+  font-family:inherit;
+  font-size:13px;
+  margin-top:23px;
+  box-shadow:0 0 15px rgba(255,100,200,.12);
+}
+
+.main-button:hover {
+  background:rgba(255,100,200,.3);
+}
+
+#letter {
+  display:none;
+  margin-top:30px;
+  padding:27px 22px;
+  border:1px solid #e28bce;
+  border-radius:20px;
+  background:rgba(255,255,255,.08);
+  line-height:2;
+  font-size:14px;
+  animation:appear 1s ease;
+}
+
+#letter h2 {
+  font-family:'Playfair Display',serif;
+  font-size:28px;
+  color:#ffb5e5;
+  margin-bottom:20px;
+}
+
+.wedding {
+  margin-top:25px;
+  padding:22px;
+  border:1px solid rgba(255,174,229,.5);
+  border-radius:18px;
+  background:rgba(255,120,210,.09);
+}
+
+.wedding h3 {
+  font-family:'Playfair Display',serif;
+  font-style:italic;
+  color:#ffb5e5;
+  font-size:22px;
+  margin-bottom:12px;
+}
+
+.wedding p {
+  font-size:13px;
+  line-height:1.9;
+}
+
+#voiceSection {
+  display:none;
+  margin-top:28px;
+  padding:23px;
+  border:1px solid #e28bce;
+  border-radius:18px;
+  background:rgba(255,255,255,.07);
+}
+
+#voiceSection h3 {
+  font-family:'Playfair Display',serif;
+  color:#ffb5e5;
+  margin-bottom:10px;
+}
+
+footer {
+  margin-top:45px;
+  font-family:'Playfair Display',serif;
+  font-style:italic;
+  font-size:21px;
+  color:#ffb5e5;
+}
+
+.heart {
+  position:fixed;
+  bottom:-30px;
+  z-index:2;
+  pointer-events:none;
+  animation:floatUp 8s linear forwards;
+}
+
+@keyframes floatUp {
+  to {
+    transform:translateY(-110vh) rotate(360deg);
+    opacity:0;
+  }
+}
+
+@keyframes appear {
+  from { opacity:0; transform:translateY(15px); }
+  to { opacity:1; transform:translateY(0); }
+}
+
+@media(max-width:400px) {
+  .container { padding-top:45px; }
+  .countdown { gap:5px; }
+  .time-box { padding:12px 2px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="small-title">✦ MADE WITH LOVE FOR YOU ✦</div>
+
+  <h1>Her Special Day</h1>
+  <div class="subtitle">is Coming ♡</div>
+
+  <p class="description">
+    Another year to love you more.
+  </p>
+
+  <div class="countdown">
+    <div class="time-box">
+      <span id="days">00</span>
+      <small>DAYS</small>
+    </div>
+    <div class="time-box">
+      <span id="hours">00</span>
+      <small>HOURS</small>
+    </div>
+    <div class="time-box">
+      <span id="minutes">00</span>
+      <small>MINUTES</small>
+    </div>
+    <div class="time-box">
+      <span id="seconds">00</span>
+      <small>SECONDS</small>
+    </div>
+  </div>
+
+  <div class="date">♡ FEBRUARY 14, 2027 ♡</div>
+
+  <div class="message">
+    I used to pray for beautiful things in life,
+    <br>
+    but I never expected that one of my greatest blessings would be you.
+    <br>
+    Thank You, Lord, for letting our paths cross. ♡
+    <br><br>
+    Happy Birthday, my love.
+  </div>
+
+  <div class="player">
+    <button onclick="toggleMusic()" id="playButton">▶</button>
+    <div class="track">
+      <span id="songTitle">God Gave Me You</span>
+      <small id="songArtist">Dave Barnes</small>
+    </div>
+  </div>
+
+  <button class="main-button" onclick="openLetter()">
+    💌 Open My Letter ♡
+  </button>
+
+  <div id="letter">
+
+    <h2>To My Dearest Adi ♡</h2>
+
+    Happy Birthday, my love!
+
+    <br><br>
+
+    I hope you always remember how precious you are.
+    You have brought so much happiness, peace,
+    and meaning into my life.
+
+    <br><br>
+
+    I may not have everything figured out,
+    and I cannot promise that every day will be perfect.
+    But I want you to know that I am grateful for you,
+    and I will keep choosing to love you
+    through every season of life.
+
+    <br><br>
+
+    You are one of the greatest blessings
+    I have ever received.
+
+    <br><br>
+
+    I pray that God continues to guide you,
+    protect you, and bless you with everything
+    your beautiful heart deserves.
+
+    <br><br>
+
+    I love you so much, Adi. ♡
+
+    <div class="wedding">
+
+      <h3>And someday... ♡</h3>
+
+      <p>
+        I remember you telling me that
+        <b>Your Love by Michael Pangilinan</b>
+        is the song you dream of having
+        at your wedding.
+        <br><br>
+
+        I don't know everything that tomorrow holds,
+        but I hope that one day, I'll be standing there
+        with you, listening to this song,
+        knowing that the girl I once prayed for
+        is finally beside me.
+        <br><br>
+
+        Until that day comes,
+        I'll keep loving you one day at a time.
+      </p>
+
+    </div>
+
+    <button class="main-button" onclick="showVoice()">
+      🎙️ One Last Surprise
+    </button>
+
+    <div id="voiceSection">
+
+      <h3>A Message From Me ♡</h3>
+
+      <p style="font-size:13px;line-height:1.8">
+        I wanted you to hear this from my own voice.
+        This is something I made especially for you.
+      </p>
+
+      <br>
+
+      <button class="main-button" onclick="playVoice()">
+        ▶ Play My Voice Message
+      </button>
+
+    </div>
+
+  </div>
+
+  <footer>
+    I Love You, Adi ♡
+    <br>
+    <span style="font-size:12px">
+      Always grateful for you.
+    </span>
+  </footer>
+
+</div>
+
+<audio id="song" loop>
+  <source id="songSource" src="god-gave-me-you.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="voice" src="voice-message.mp3"></audio>
+
+<script>
+
+// FEBRUARY 14, 2027 - PHILIPPINE TIME
+const birthday = new Date(
+  "2027-02-14T00:00:00+08:00"
+).getTime();
+
+function updateCountdown() {
+
+  let distance = birthday - Date.now();
+
+  if (distance <= 0) {
+    document.getElementById("days").innerText = "00";
+    document.getElementById("hours").innerText = "00";
+    document.getElementById("minutes").innerText = "00";
+    document.getElementById("seconds").innerText = "00";
+
+    document.querySelector("h1").innerText = "Happy Birthday!";
+    document.querySelector(".subtitle").innerText = "My Love ♡";
+    return;
+  }
+
+  const d = Math.floor(distance / 86400000);
+  const h = Math.floor((distance / 3600000) % 24);
+  const m = Math.floor((distance / 60000) % 60);
+  const s = Math.floor((distance / 1000) % 60);
+
+  document.getElementById("days").innerText = d;
+  document.getElementById("hours").innerText = String(h).padStart(2,"0");
+  document.getElementById("minutes").innerText = String(m).padStart(2,"0");
+  document.getElementById("seconds").innerText = String(s).padStart(2,"0");
+}
+
+updateCountdown();
+setInterval(updateCountdown,1000);
+
+
+// MUSIC PLAYER
+
+const song = document.getElementById("song");
+const voice = document.getElementById("voice");
+const playButton = document.getElementById("playButton");
+
+function updatePlayer(title,artist,file) {
+
+  song.pause();
+  song.src = file;
+  song.load();
+
+  document.getElementById("songTitle").innerText = title;
+  document.getElementById("songArtist").innerText = artist;
+
+  song.play().then(() => {
+    playButton.innerText = "Ⅱ";
+  }).catch(() => {
+    playButton.innerText = "▶";
+  });
+}
+
+function toggleMusic() {
+
+  if (song.paused) {
+    song.play().then(() => {
+      playButton.innerText = "Ⅱ";
+    }).catch(() => {
+      alert("Please check your music file.");
+    });
+  } else {
+    song.pause();
+    playButton.innerText = "▶";
+  }
+}
+
+song.addEventListener("ended", () => {
+  playButton.innerText = "▶";
+});
+
+
+// OPEN BIRTHDAY LETTER
+
+function openLetter() {
+
+  const letter = document.getElementById("letter");
+
+  letter.style.display = "block";
+
+  // Play her dream wedding song
+  updatePlayer(
+    "Your Love",
+    "Michael Pangilinan",
+    "your-love.mp3"
+  );
+
+  letter.scrollIntoView({
+    behavior:"smooth",
+    block:"start"
+  });
+}
+
+
+// VOICE RECORDING
+
+function showVoice() {
+
+  document.getElementById("voiceSection").style.display = "block";
+
+  song.pause();
+  playButton.innerText = "▶";
+
+  document.getElementById("voiceSection").scrollIntoView({
+    behavior:"smooth",
+    block:"center"
+  });
+}
+
+function playVoice() {
+
+  song.pause();
+  playButton.innerText = "▶";
+
+  voice.currentTime = 0;
+
+  voice.play().catch(() => {
+    alert("Please check your voice recording file.");
+  });
+}
+
+
+// FLOATING HEARTS AND FLOWERS
+
+function createHeart() {
+
+  const heart = document.createElement("div");
+
+  heart.className = "heart";
+
+  heart.innerText = ["♡","♥","✦","🌸","🌷"][
+    Math.floor(Math.random()*5)
+  ];
+
+  heart.style.left = Math.random()*100 + "vw";
+  heart.style.fontSize = (12+Math.random()*18)+"px";
+  heart.style.color = "#ff9cde";
+  heart.style.animationDuration = (6+Math.random()*5)+"s";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(),11000);
+}
+
+setInterval(createHeart,650);
+
+</script>
+
+</body>
+</html>
